@@ -114,15 +114,9 @@ This board could also be powered from a Solar Panel.
 
 ## **Purchase**
 
+Check the DitroniX website for AQIL boards, kit options and compatible accessories. Check the eBay store for current listings.
+
 <p align="center"><a href="https://ditronix.net/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/DitroniX%20Shop.png" alt="DitroniX Shop" width="49%"></a> <a href="https://www.ebay.co.uk/usr/ditronixuk"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/eBay%20Shop.png" alt="DitroniX eBay Store" width="49%"></a></p>
-
-
-Via our DitroniX.net [Shop](https://ditronix.net/shop/) 
-
-Via [eBay](https://www.ebay.co.uk/usr/ditronixuk)   
-
-
-Our STEM SDK boards and accessories are available from our online shops on [eBay](https://www.ebay.co.uk/usr/ditronixuk) 
 
 ## **Further Information**
 
