@@ -3,9 +3,11 @@
 
 Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
 
-| Folder | Contents |
+### Getting started
+
+| Example or folder | What it provides |
 | --- | --- |
-| [Arduino](Arduino/) | Arduino sketches (17 entry files). |
+| [Arduino](Arduino/) | Standalone Arduino sketches. Open a sketch from its own folder and follow its board and library settings. |
 <!-- /ditronix-code-index -->
 
 ** AQIL - ESP32-C6 SX1262 LoRa Air Quality Monitor IoT Weather-Station **

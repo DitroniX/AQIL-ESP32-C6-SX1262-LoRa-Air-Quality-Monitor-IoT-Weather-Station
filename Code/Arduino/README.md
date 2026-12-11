@@ -6,24 +6,36 @@ Arduino sketches for this repository.
 
 Open the selected sketch from its own folder in Arduino IDE. Use the board, libraries and serial settings specified in the sketch or its own README, then select the board and port before uploading.
 
-| Folder | Contents |
+### Metering and calibration
+
+| Example or folder | What it provides |
 | --- | --- |
-| [Battery Test](Battery_Test/) | Arduino sketches. |
-| [BME280 Test](BME280_Test/) | Arduino sketches. |
-| [Combined Sensor Test](Combined_Sensor_Test/) | Arduino sketches. |
-| [DOW Test](DOW_Test/) | Arduino sketches. |
-| [I2C Port Scanner Test](I2C_Port_Scanner_Test/) | Arduino sketches. |
-| [Light Sensor Test](Light_Sensor_Test/) | Arduino sketches. |
-| [LoRa Module Carrier Test](LoRa_Module_Carrier_Test/) | Arduino sketches. |
-| [LoRa Module Channel Activity Detection Blocking Test](LoRa_Module_Channel_Activity_Detection_Blocking_Test/) | Arduino sketches. |
-| [LoRa Module Morse Test](LoRa_Module_Morse_Test/) | Arduino sketches. |
-| [LoRa Module RTTY Test](LoRa_Module_RTTY_Test/) | Arduino sketches. |
-| [LoRa Module Spectrum Scan Test](LoRa_Module_Spectrum_Scan_Test/) | Arduino sketches. |
-| [LoRa Module Test RadioLib](LoRa_Module_Test_RadioLib/) | Arduino sketches. |
-| [LoRa Module TX Packet Test](LoRa_Module_TX_Packet_Test/) | Arduino sketches. |
-| [LoRa Point to Point Test](LoRa_Point_to_Point_Test/) | Arduino sketches. |
-| [RGB LED Test](RGB_LED_Test/) | Arduino sketches. |
-| [SCD4x Sensor Test](SCD4x_Sensor_Test/) | Arduino sketches. |
-| [User Button Test](User_Button_Test/) | Arduino sketches. |
+| [Battery Test](Battery_Test/) | Check battery-related readings on the test board. |
+
+### Inputs, outputs and I²C peripherals
+
+| Example or folder | What it provides |
+| --- | --- |
+| [BME280 Test](BME280_Test/) | Read the BME280 environmental sensor. |
+| [Combined Sensor Test](Combined_Sensor_Test/) | Read multiple onboard sensors in one bench test. |
+| [DOW Test](DOW_Test/) | Exercise the 1-Wire sensor interface. |
+| [I2C Port Scanner Test](I2C_Port_Scanner_Test/) | List addresses that acknowledge on the I²C bus. |
+| [Light Sensor Test](Light_Sensor_Test/) | Check readings from the ambient-light sensor. |
+| [RGB LED Test](RGB_LED_Test/) | Exercise the addressable RGB LED output. |
+| [SCD4x Sensor Test](SCD4x_Sensor_Test/) | Check readings from the SCD4x CO₂ sensor. |
+| [User Button Test](User_Button_Test/) | Observe the user-button input and its reported state. |
+
+### Communications
+
+| Example or folder | What it provides |
+| --- | --- |
+| [LoRa Module Carrier Test](LoRa_Module_Carrier_Test/) | Generate an RF carrier for bench testing at the configured frequency. |
+| [LoRa Module Channel Activity Detection Blocking Test](LoRa_Module_Channel_Activity_Detection_Blocking_Test/) | Exercise radio channel activity detection before sending. |
+| [LoRa Module Morse Test](LoRa_Module_Morse_Test/) | Transmit a Morse-code test signal. |
+| [LoRa Module RTTY Test](LoRa_Module_RTTY_Test/) | Exercise radioteletype transmission with the radio module. |
+| [LoRa Module Spectrum Scan Test](LoRa_Module_Spectrum_Scan_Test/) | Use the SX1262 spectrum-scanning example to inspect radio activity. |
+| [LoRa Module Test RadioLib](LoRa_Module_Test_RadioLib/) | Exercise basic radio setup and verify the module responds. |
+| [LoRa Module TX Packet Test](LoRa_Module_TX_Packet_Test/) | Transmit a LoRa test packet and verify it on a compatible receiver. |
+| [LoRa Point to Point Test](LoRa_Point_to_Point_Test/) | Test a direct LoRa link between compatible radios. |
 
 [All code examples](../)
