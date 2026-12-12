@@ -1,48 +1,46 @@
-** AQIL - ESP32-C6 SX1262 LoRa Air Quality Monitor IoT Weather-Station **
+# AQIL datasheets and design information
 
-------------
+Schematics, component references, and graphics for the AQIL ESP32-C6 and SX1262 LoRa air-quality monitor. Check the board revision printed on your hardware before using a schematic.
 
-This folder contains applicable datasheets and design information.
+[AQIL documentation](https://ditronix.github.io/projects/aqil/) · [Code](../Code/README.md) · [Certification](../Certification/README.md)
 
+## Schematics and system overview (PDF)
 
+- [AQIL ESP32C6 LoRa SCD41 SDK v1.2603.102 Schematic BLK](AQIL%20ESP32C6%20LoRa%20SCD41%20SDK%20v1.2603.102%20Schematic%20BLK.pdf)
+- [AQIL ESP32C6 LoRa SCD41 SDK v1.2603.102 Schematic](AQIL%20ESP32C6%20LoRa%20SCD41%20SDK%20v1.2603.102%20Schematic.pdf)
+- [DitroniX.net Lora Topology Overview](DitroniX.net%20Lora%20Topology%20Overview.pdf)
+- [DitroniX.net-Lora-Topology-Overview](DitroniX.net-Lora-Topology-Overview.pdf)
 
+## Component datasheets, manuals and application notes (PDF)
 
-## **Further Information**
+- [AT24C32-64 EEPROM Datasheet](AT24C32-64%20EEPROM%20Datasheet.pdf)
+- [BME280 DS001-10 Datasheet](BME280_DS001-10%20Datasheet.pdf)
+- [Chipanalog CS48520D Datasheet](Chipanalog%20CS48520D%20Datasheet.pdf)
+- [E22-900M22S UserManual EN v1.4](E22-900M22S_UserManual_EN_v1.4.pdf)
+- [E22-900MM22S Datasheet](E22-900MM22S%20Datasheet.pdf)
+- [ESP32-C6 Mini 1 Datasheet](ESP32-C6%20Mini%201%20Datasheet.pdf)
+- [ESP32-C6 Technical Reference Manual](ESP32-C6%20Technical%20Reference%20Manual.pdf)
+- [SCD4x Application Note Low Power Operation](SCD4x%20Application%20Note%20Low%20Power%20Operation.pdf)
+- [SCD4x Datasheet](SCD4x%20Datasheet.pdf)
+- [SFH 2440 L Datasheet](SFH%202440%20L%20Datasheet.pdf)
+- [TOGIALED S1615 RGB Datasheet](TOGIALED%20S1615%20RGB%20Datasheet.pdf)
+- [WCH CH340K USB UART Datasheet](WCH%20CH340K%20USB%20UART%20Datasheet.pdf)
 
-Additional information, and other technical details on this project, may be found in the related repository pages.
+## Board graphics, photos and utility screenshots
 
-**Repository Folders**
+- [AQIL - ESP32-C6 SX1262 LoRa Air Quality Monitor IoT Weather Station](AQIL%20-%20ESP32-C6%20SX1262%20LoRa%20Air%20Quality%20Monitor%20IoT%20Weather%20Station.png)
+- [AQIL - In The Bag](AQIL%20-%20In%20The%20Bag.png)
+- [AQIL ESP32-C6 SX1262 LoRa Air Quality Monitor IoT Weather Station Board](AQIL%20ESP32-C6%20SX1262%20LoRa%20Air%20Quality%20Monitor%20IoT%20Weather%20Station%20Board.png)
+- [AQIL ESP32C6 LoRa SDK Pin Matrix](AQIL%20ESP32C6%20LoRa%20SDK%20Pin%20Matrix.png)
+- [AQIL SCD41 Packaged](AQIL%20SCD41%20Packaged.png)
+- [AQIL-Product-Features](AQIL-Product-Features.png)
+- [DS18S20 External Temperature Probe with Cable](DS18S20%20External%20Temperature%20Probe%20with%20Cable.PNG)
+- [DitroniX.net Lora Satellite Overview](DitroniX.net%20Lora%20Satellite%20Overview.png)
+- [DitroniX.net Lora Topology Overview](DitroniX.net%20Lora%20Topology%20Overview.png)
+- [Serial Port Notifier Added](Serial%20Port%20Notifier%20Added.png)
+- [Serial Port Notifier Removed](Serial%20Port%20Notifier%20Removed.png)
+- [Serial Port Notifier Utility](Serial%20Port%20Notifier%20Utility.png)
 
- - **Code** *(Code examples for Arduino  IDE, Raspberry Pi and PlatformIO)*
- -  **Datasheets and Information** *(Component Datasheets, Schematics, Board Layouts, Photos, Technical Documentation)*
- - **Certification** *(Related Repository Project or Part, Certification Information)*
+---
 
-**Repository Tabs**
-
- - **Wiki** *(Related Repository Wiki pages and Technical User Information)*
- - **Discussions** *(Related Repository User Discussion Forum)*
- - **Issues** *(Related Repository Technical Issues and Fixes)*
-
-***
-
-We value our Customers, Users of our designs and STEM Communities, all over the World . Should you have any other questions, or feedback to share to others, please feel free to:
-
-* Visit the related [Project](https://github.com/DitroniX?tab=repositories) *plus the related* **Discussions** and **Wiki** Pages.  See tab in each separate repository.
-* **Project Community Information** can be found at https://www.hackster.io/DitroniX
-* [DitroniX.net Website - Contact Us](https://ditronix.net/contact/)
-* **Twitter**: [https://twitter.com/DitroniX](https://twitter.com/DitroniX)
-* [Supporting the STEM Projects - BuyMeACoffee](https://www.buymeacoffee.com/DitroniX)
-*  **LinkedIN**: [https://www.linkedin.com/in/g8puo/](https://www.linkedin.com/in/g8puo/)
-
-***Dave Williams, Maidstone, UK.***
-
-Electronics Engineer | Software Developer | R&D Support | RF Engineering | Product Certification and Testing | STEM Ambassador
-
-## STEM
-
-**Supporting [STEM Learning](https://www.stem.org.uk/)**
-
-Life is one long exciting learning curve, help others by setting the seed to knowledge.
-
-![DitroniX Supporting STEM](https://hackster.imgix.net/uploads/attachments/1606838/stem_ambassador_-_100_volunteer_badge_edxfxlrfbc1_bjdqharfoe1_xbqi2KUcri.png?auto=compress%2Cformat&w=540&fit=max)
-
+DitroniX · STEM technology for the community · AQIL
