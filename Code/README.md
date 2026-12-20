@@ -72,3 +72,6 @@ Code/
 ├── Arduino/
 ```
 
+## Reference documents
+
+- [Board devices and functions](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/wiki/Board-Devices-and-Functions)
