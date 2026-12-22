@@ -1,13 +1,21 @@
 # AQIL datasheets and design information
 
+<!-- schematic-pdf-table:start -->
+## Schematic PDF downloads
+
+The colour PDF helps distinguish signals and connections when viewing the schematic on screen. The BK (black) PDF gives fine lines and small component labels stronger contrast, which can make them clearer on some printers, particularly in monochrome. Choose the version that reads best on your printer, and always use the drawing revision that matches your board.
+
+| Board revision | Colour PDF | BK (black) PDF |
+| --- | --- | --- |
+| v1.2603.102 | [Colour](AQIL%20ESP32C6%20LoRa%20SCD41%20SDK%20v1.2603.102%20Schematic.pdf) | [BK (black)](AQIL%20ESP32C6%20LoRa%20SCD41%20SDK%20v1.2603.102%20Schematic%20BLK.pdf) |
+<!-- schematic-pdf-table:end -->
+
 Schematics, component references, and graphics for the AQIL ESP32-C6 and SX1262 LoRa air-quality monitor. Check the board revision printed on your hardware before using a schematic.
 
 [AQIL documentation](https://ditronix.github.io/projects/aqil/) · [Code](../Code/README.md) · [Certification](../Certification/README.md)
 
 ## Schematics and system overview (PDF)
 
-- [AQIL ESP32C6 LoRa SCD41 SDK v1.2603.102 Schematic BLK](AQIL%20ESP32C6%20LoRa%20SCD41%20SDK%20v1.2603.102%20Schematic%20BLK.pdf)
-- [AQIL ESP32C6 LoRa SCD41 SDK v1.2603.102 Schematic](AQIL%20ESP32C6%20LoRa%20SCD41%20SDK%20v1.2603.102%20Schematic.pdf)
 - [DitroniX.net Lora Topology Overview](DitroniX.net%20Lora%20Topology%20Overview.pdf)
 - [DitroniX.net-Lora-Topology-Overview](DitroniX.net-Lora-Topology-Overview.pdf)
 
