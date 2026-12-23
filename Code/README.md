@@ -3,6 +3,16 @@
 
 Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
 
+<!-- ditronix-code-introduction -->
+Use this folder to explore the code and firmware for **AQIL**. The available folders include `Arduino`. Choose an example for your hardware, read its README, and check its dependencies and configuration before building or uploading.
+<!-- /ditronix-code-introduction -->
+
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Project overview](https://docs.ditronix.net/projects/aqil/) · [Board devices](https://docs.ditronix.net/projects/aqil/Board-Devices-and-Functions) · [Discussions](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/discussions)
+<!-- /ditronix-guide-links -->
+
 ### Getting started
 
 | Example or folder | What it provides |

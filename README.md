@@ -1,7 +1,11 @@
 # AQIL - ESP32-C6 SX1262 LoRa Air Quality Monitor IoT Weather Station
 **Supporting STEM Electronic Internet of Things & Home Automation Technology for Smart Energy Monitoring**
 
-[![DitroniX WiKi Pages](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/GitHub%20WiKi.png?raw=true)](https://ditronix.github.io/projects/aqil/)
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Project overview](https://docs.ditronix.net/projects/aqil/) · [Code docs](https://docs.ditronix.net/code/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/) · [Board devices](https://docs.ditronix.net/projects/aqil/Board-Devices-and-Functions) · [Discussions](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/discussions)
+<!-- /ditronix-guide-links -->
 
 [**For Latest Project Updates - Click Here**](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station?tab=readme-ov-file#updates)
 
@@ -150,4 +154,3 @@ Code/
 
 See `Code/` for the complete firmware and example sources.
 <!-- /codex-root-tree -->
-
