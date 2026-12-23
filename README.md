@@ -1,11 +1,30 @@
 # AQIL - ESP32-C6 SX1262 LoRa Air Quality Monitor IoT Weather Station
-**Supporting STEM Electronic Internet of Things & Home Automation Technology for Smart Energy Monitoring**
+
+<!-- ditronix-project-overview -->
+AQIL combines ESP32-C6 and LoRa with air-quality and environmental sensors for remote monitoring and weather-station projects.
+<!-- /ditronix-project-overview -->
 
 <!-- ditronix-guide-links -->
 ## Find a guide
 
 [Project overview](https://docs.ditronix.net/projects/aqil/) · [Code docs](https://docs.ditronix.net/code/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/) · [Board devices](https://docs.ditronix.net/projects/aqil/Board-Devices-and-Functions) · [Board updates](https://docs.ditronix.net/projects/aqil/Updates) · [Discussions](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/discussions)
 <!-- /ditronix-guide-links -->
+
+<!-- ditronix-project-at-a-glance -->
+## Board at a glance
+
+| What it offers | Details |
+| --- | --- |
+| Processor and radio | ESP32-C6 with an SX1262 LoRa interface. |
+| Air quality | CO₂ sensing using the documented fitted sensor variant. |
+| Environment | BME280 temperature, humidity and barometric-pressure measurements. |
+| Additional sensing | Ambient light sensing and external sensor interfaces. |
+| Expansion | I²C display and peripheral connections. |
+<!-- /ditronix-project-at-a-glance -->
+
+**Supporting STEM Electronic Internet of Things & Home Automation Technology for Smart Energy Monitoring**
+
+
 
 
 **AQIL** is an ESP32-C6 (2.4GHz), based SX1262 LoRa Air Quality Monitor IoT Weather Station
